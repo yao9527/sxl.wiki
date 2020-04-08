@@ -1,10 +1,10 @@
-## 请求URL http://host/api/merchants/v1?act=sendCodeMsg
+## 请求URL http://host/api/merchants/v1?act=getUserInfo
 ### 请求方式 POST
 ### 请求头 header
 |参数|类型|是否必填|注释|
 |:-:|:-:|:-:|:-:|
 |token|string|是|token码
-
+### 请求body 无
 #### 返回示例
 ```
 {
