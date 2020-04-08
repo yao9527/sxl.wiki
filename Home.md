@@ -1,6 +1,6 @@
 ## sxl接口列表
 
-1、[基础接口](https://github.com/yao9527/data-transport/wiki/%E5%A4%96%E7%BD%91%E9%80%9A%E9%81%93%E5%88%97%E8%A1%A8)
+1、[签名算法](https://github.com/yao9527/sxl/wiki/%E9%AA%8C%E7%AD%BE%E7%AE%97%E6%B3%95)
 
 2、[商户模块-用户](https://github.com/yao9527/data-transport/wiki/%E6%B7%BB%E5%8A%A0%E5%A4%96%E7%BD%91%E9%80%9A%E9%81%93)
 
