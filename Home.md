@@ -4,7 +4,7 @@
 
 2、[商户模块-用户](https://github.com/yao9527/sxl/wiki/%E7%94%A8%E6%88%B7)
 
-3、[商户模块-任务](https://github.com/yao9527/sxl/wiki/%E7%94%A8%E6%88%B7)
+3、[商户模块-任务](https://github.com/yao9527/sxl/wiki/%E4%BB%BB%E5%8A%A1)
 
 
 
