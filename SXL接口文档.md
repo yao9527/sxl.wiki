@@ -6,7 +6,7 @@
 
  ■ [商户](https://github.com/yao9527/sxl/wiki/%E5%95%86%E6%88%B7APP%E6%8E%A5%E5%8F%A3%E5%88%97%E8%A1%A8)
 
- ■ [管理后台](https://www.baidu.com)
+ ■ [管理后台](https://github.com/yao9527/sxl/wiki/%E7%AE%A1%E7%90%86%E5%90%8E%E5%8F%B0%E6%8E%A5%E5%8F%A3%E5%88%97%E8%A1%A8)
 
 
 
