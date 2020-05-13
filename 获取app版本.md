@@ -14,6 +14,7 @@
         "description": "Android版本更新迭代v0.0.6",
         "downloadAndroidLink": "https://www.hengyunwangke.cn/suixinling/tools/suixinling_user_0420_1.apk",
         "downloadIOSLink": "https://www.hengyunwangke.cn",
+        "type": 0,
         "must": true,
         "versionString": "0",
         "want": false
