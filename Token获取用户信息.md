@@ -11,15 +11,24 @@
     "code": 0,
     "message": "获取成功",
     "data": {
-        "id": 3,
-        "merchant_no": "YHBH0000000003",
-        "phone": "15111111111",
-        "status": 1,
+        "id": 49,
+        "pid": 0,
+        "merchant_no": "YHBH0000000049",
+        "phone": "15189763996",
+        "status": 1,   //0不通过1通过2禁用3待审核
         "login_num": 1,
-        "last_login_time": "2020-04-08 17:29:21",
+        "last_login_time": "2020-07-23 16:51:47",
         "invite_code": "",
-        "created_at": "2020-04-08 17:29:21",
-        "updated_at": "2020-04-08 17:29:21"
+        "is_delete": 0,
+        "source": null,
+        "is_agent": 0,
+        "agent_level_id": 1,
+        "agent_update_at": "2020-07-23 16:51:47",
+        "wx_pay_account": null,
+        "alipay_pay_account": null,
+        "created_at": "2020-07-23 16:51:47",
+        "updated_at": "2020-07-23 17:02:37",
+        "client_ip": "58.247.201.180"
     }
 }
 ```
