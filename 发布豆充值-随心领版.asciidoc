@@ -13,6 +13,7 @@
 |session_key|string|否|如果是微信支付，此项必填
 |encrypted_data|string|否|如果是微信支付，此项必填
 |iv|string|否|如果是微信支付，此项必填
+
 #### 传输数据类型 json
 #### 传输示例
 ```
