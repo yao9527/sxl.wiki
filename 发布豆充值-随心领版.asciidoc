@@ -1,0 +1,44 @@
+## 请求URL http://host/api/bill/v1?act=addBeans
+### 请求方式 POST
+### 请求头 headers
+|参数|类型|是否必填|注释|
+|:-:|:-:|:-:|:-:|
+|token|string|是|token码
+
+### 请求body
+|参数|类型|是否必填|注释|
+|:-:|:-:|:-:|:-:|
+|amount|int|是|金额
+|pay_type|int|是|支付方式 1微信 2支付宝 
+|session_key|string|否|如果是微信支付，此项必填
+|encrypted_data|string|否|如果是微信支付，此项必填
+|iv|string|否|如果是微信支付，此项必填
+#### 传输数据类型 json
+#### 传输示例
+```
+{
+    "amount":10,
+    "pay_type":2
+}
+```
+#### 返回示例
+微信返回结果
+```
+{
+    "code": 0,
+    "message": "成功",
+    "data": null
+}
+```
+支付宝返回结果
+```
+{
+    "code": 0,
+    "message": "成功",
+    "data": {
+        "order_id": "WD21579065755372",
+        "qrcode": "https://qr.alipay.com/bax07457mypzmbrzk80i00c2",
+        "order_no":"CZ202004281833170002141463"
+    }
+}
+```
