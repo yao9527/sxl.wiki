@@ -3,14 +3,16 @@
 ### 请求头 headers
 |参数|类型|是否必填|注释|
 |:-:|:-:|:-:|:-:|
-|token|string|是|token码
+|token|string|是|token码|
 
 ### 请求body
 |参数|类型|是否必填|注释|
 |:-:|:-:|:-:|:-:|
-|amount|int|是|金额
-|pay_type|int|是|支付方式 1微信 2支付宝 
-
+|amount|int|是|金额|
+|pay_type|int|是|支付方式 1微信 2支付宝|
+|session_key|string|否|如果是微信支付，此项必填|
+|encrypted_data|string|否|如果是微信支付，此项必填|
+|iv|string|否|如果是微信支付，此项必填|
 
 #### 传输数据类型 json
 #### 传输示例
